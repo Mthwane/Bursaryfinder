@@ -1,0 +1,31 @@
+{
+  "name": "@bursaryfinder/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "node scripts/run-electron-vite.mjs dev",
+    "build": "node scripts/run-electron-vite.mjs build",
+    "preview": "node scripts/run-electron-vite.mjs preview",
+    "smoke": "node scripts/smoke-test.mjs",
+    "typecheck": "tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@bursaryfinder/shared": "*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.7.0",
+    "electron-vite": "^6.0.0",
+    "typescript": "^5.8.0",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}
